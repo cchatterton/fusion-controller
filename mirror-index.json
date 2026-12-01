@@ -118,13 +118,19 @@
       }
     },
     "wp-crontrol": {
-      "latest": "2.0.0",
+      "latest": "2.0.1",
       "versions": {
         "2.0.0": {
           "requires": "6.6",
           "requires_php": "7.4",
           "sha256": "84047d3346432f401044a2627a943524e73c64a1e856292d22fc3f3ccee65cc7",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wp-crontrol-v2.0.0/wp-crontrol-2.0.0.zip"
+        },
+        "2.0.1": {
+          "requires": "6.6",
+          "requires_php": "7.4",
+          "sha256": "dcabdd7d0e6b3ccb97468428c2ce597a59b70285634cd34ec57e283879263e69",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wp-crontrol-v2.0.1/wp-crontrol-2.0.1.zip"
         }
       }
     },
