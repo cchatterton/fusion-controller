@@ -160,13 +160,19 @@
       }
     },
     "wordfence": {
-      "latest": "9.1.1",
+      "latest": "9.2.0",
       "versions": {
         "9.1.1": {
           "requires": "4.7",
           "requires_php": "7.0",
           "sha256": "51acb206ebaef1756e03112df81c749a70e4086d1a71b6e3426373e393880ad1",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wordfence-v9.1.1/wordfence-9.1.1.zip"
+        },
+        "9.2.0": {
+          "requires": "4.7",
+          "requires_php": "7.0",
+          "sha256": "cd4ee9cbac33c9cacb341003fb06c92514ec47b341d954ecaea764218eb39a1a",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wordfence-v9.2.0/wordfence-9.2.0.zip"
         }
       }
     },
