@@ -24,7 +24,7 @@
       }
     },
     "disable-comments": {
-      "latest": "2.9.2",
+      "latest": "2.9.3",
       "versions": {
         "2.9.1": {
           "requires": "5.0",
@@ -37,6 +37,12 @@
           "requires_php": "7.0",
           "sha256": "5b5c3697d9f217388f762fede0acf7053e72bec294801656bd6dcf67b7359b9e",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-disable-comments-v2.9.2/disable-comments-2.9.2.zip"
+        },
+        "2.9.3": {
+          "requires": "5.0",
+          "requires_php": "7.0",
+          "sha256": "633ffc8b6e07a932051ef51a05ed81f84c6d1fcf582e623276e198a9d100d446",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-disable-comments-v2.9.3/disable-comments-2.9.3.zip"
         }
       }
     },
@@ -194,7 +200,7 @@
       }
     },
     "wpide": {
-      "latest": "3.6.6",
+      "latest": "3.6.7",
       "versions": {
         "3.6.5": {
           "requires": "5.9",
@@ -207,6 +213,12 @@
           "requires_php": "7.4.0",
           "sha256": "c8618c98d9acb9a5bc37ba7213afabbabf8eabd893c1a9ed148e0c9cf0f95dd1",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wpide-v3.6.6/wpide-3.6.6.zip"
+        },
+        "3.6.7": {
+          "requires": "5.9",
+          "requires_php": "7.4.0",
+          "sha256": "d67d6cf2f2fb488d73687eb87ac010ca3a7732458380b8944afabcceb9d98dfb",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wpide-v3.6.7/wpide-3.6.7.zip"
         }
       }
     }
