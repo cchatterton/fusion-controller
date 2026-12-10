@@ -1,7 +1,7 @@
 {
   "packages": {
     "cms-tree-page-view": {
-      "latest": "2.7.3",
+      "latest": "2.8.0",
       "versions": {
         "2.7.0": {
           "requires": "6.6",
@@ -20,6 +20,12 @@
           "requires_php": "7.4",
           "sha256": "ae33cf807f48e9f5101c540a81198d8161413a8282afc88d0bea08ec9320f0f1",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-cms-tree-page-view-v2.7.3/cms-tree-page-view-2.7.3.zip"
+        },
+        "2.8.0": {
+          "requires": "6.6",
+          "requires_php": "7.4",
+          "sha256": "bccbd048ea2dea9a7a924cbec654914c737ecbda461f6300c4f38751ed296ace",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-cms-tree-page-view-v2.8.0/cms-tree-page-view-2.8.0.zip"
         }
       }
     },
@@ -113,7 +119,7 @@
       }
     },
     "wordfence": {
-      "latest": "9.2.0",
+      "latest": "9.2.1",
       "versions": {
         "9.1.1": {
           "requires": "4.7",
@@ -126,6 +132,12 @@
           "requires_php": "7.0",
           "sha256": "cd4ee9cbac33c9cacb341003fb06c92514ec47b341d954ecaea764218eb39a1a",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wordfence-v9.2.0/wordfence-9.2.0.zip"
+        },
+        "9.2.1": {
+          "requires": "4.7",
+          "requires_php": "7.0",
+          "sha256": "828474ed6421052544318e71644654a99f6d0e8684ba7e0900d37c86c33918c3",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wordfence-v9.2.1/wordfence-9.2.1.zip"
         }
       }
     },
