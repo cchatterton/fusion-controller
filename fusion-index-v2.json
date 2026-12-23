@@ -179,7 +179,7 @@
       }
     },
     "stream": {
-      "latest": "4.5.1",
+      "latest": "4.5.2",
       "versions": {
         "4.5.0": {
           "requires": "4.6",
@@ -192,6 +192,12 @@
           "requires_php": "7.4",
           "sha256": "cd15a05cc74c4ef11bb3df6544bf8cfa3432827662b43475de3b8649ce5d422e",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-stream-v4.5.1/stream-4.5.1.zip"
+        },
+        "4.5.2": {
+          "requires": "4.6",
+          "requires_php": "7.4",
+          "sha256": "e7b9868c2cb072521f737596a46882db8c98506c26cf9838ca8e0650ac10931e",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-stream-v4.5.2/stream-4.5.2.zip"
         }
       }
     },
