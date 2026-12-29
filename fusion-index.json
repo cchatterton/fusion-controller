@@ -224,13 +224,19 @@
       }
     },
     "wpide": {
-      "latest": "3.6.11",
+      "latest": "3.6.12",
       "versions": {
         "3.6.11": {
           "requires": "5.9",
           "requires_php": "7.4.0",
           "sha256": "28f7b528acd8e1efef4c489842ac71351c2a373a2c6b18e8a868fa08f446ca0c",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wpide-v3.6.11/wpide-3.6.11.zip"
+        },
+        "3.6.12": {
+          "requires": "5.9",
+          "requires_php": "7.4.0",
+          "sha256": "119bee5c8d6757600c66e9e3e7e57ef9c0795acecb947d6ba410933ee5ec4fea",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-wpide-v3.6.12/wpide-3.6.12.zip"
         },
         "3.6.5": {
           "requires": "5.9",
