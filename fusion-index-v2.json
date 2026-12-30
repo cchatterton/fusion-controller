@@ -151,13 +151,19 @@
       }
     },
     "search-regex": {
-      "latest": "3.5.1",
+      "latest": "3.6.0",
       "versions": {
         "3.5.1": {
           "requires": "6.6",
           "requires_php": "7.4",
           "sha256": "d1dc4793dc5e01dd0cf1d620ff93ec0d2e341f0a772d075be8edcad04492cde2",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-search-regex-v3.5.1/search-regex-3.5.1.zip"
+        },
+        "3.6.0": {
+          "requires": "6.7",
+          "requires_php": "7.4",
+          "sha256": "12e7eaf4c174e55c76bceb78234ef8ce810bee308772d24ee0be091dfca4c4cc",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-search-regex-v3.6.0/search-regex-3.6.0.zip"
         }
       }
     },
