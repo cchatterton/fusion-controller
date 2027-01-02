@@ -106,13 +106,19 @@
       }
     },
     "redirection": {
-      "latest": "5.10.1",
+      "latest": "5.11.0",
       "versions": {
         "5.10.1": {
           "requires": "6.7",
           "requires_php": "7.4",
           "sha256": "f68a4be447ecba00c64e8a39d7517807ed49cc18e77b7a364c20cb31848235b7",
           "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-redirection-v5.10.1/redirection-5.10.1.zip"
+        },
+        "5.11.0": {
+          "requires": "6.8",
+          "requires_php": "7.4",
+          "sha256": "3038bdb8f080016031ff7dafe7033ef2130912f19ab4daad71ba5486b74f5119",
+          "url": "https://github.com/cchatterton/fusion-controller/releases/download/mirror-redirection-v5.11.0/redirection-5.11.0.zip"
         }
       }
     },
